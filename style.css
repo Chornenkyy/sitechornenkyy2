@@ -1,0 +1,59 @@
+.box1 {
+    justify-items: center;
+    margin-left: 500px;
+}
+.photo1{
+    justify-items: center;
+    margin-left: 800px;
+}
+.photo2{
+    justify-items: center;
+    margin-left: 800px;
+}
+.photo3{
+    justify-items: center;
+    margin-left: 800px;
+}
+.photo4{
+    justify-items: center;
+    margin-left: 600px;
+}
+.photo5{
+    justify-items: center;
+    margin-left: 800px;
+}
+.contact{
+    text-align: center;
+}
+.question{
+    text-align: center;
+}
+.eco{
+    text-align: center;
+}
+.challenge{
+    text-align: center;
+}
+.certificate{
+    text-align: center;
+    padding: 10px;
+}
+.community{
+    text-align: center;
+}
+.blog{
+    margin-left: 930px
+;
+}
+.information{
+    text-align: center;
+}
+.values{
+    text-align: center;
+}
+.eco-challenge{
+    position: absolute;
+left: 900px;
+}
+
+
